@@ -1,10 +1,10 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
 # Flares Per Class Per Year
 
 ![Flares Per Class Per Year](flares-per-type-per-year.svg)
 
-# Flares Per Class Per Month 
+# Flares Per Class Per Month
 
 ![Flares Per Class Per Month](flares-per-type-per-month.svg)
 
@@ -36,7 +36,7 @@ Usage:
 
 3.6) `./nc_to_txt.lua`
 
-4) `./count-flares.lua`		
+4) `./count-flares.lua`
 	This will write 'flares-per-type-per-year.txt' as per-year flares of each type.
 	This will also write 'flares-per-type-per-month.txt' as per-month flares of each type.
 	This will also write 'totalflares-per-month.txt' as per-month total flares.
